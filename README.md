@@ -36,7 +36,7 @@
 
 <p align="center">
   <br>
-$\color{#c0392b}{\text{           ⠀⠀ ⠀⠀    𝔦 ⠀⠀𝔞𝔪 ⠀⠀𝔶𝔬𝔲⠀⠀⠀⠀⠀ ⠀}}$<img src="https://files.catbox.moe/zcogjc.gif">$\color{#c0392b}{\text{⠀⠀  ⠀⠀⠀  𝔞𝔫𝔡 ⠀⠀𝔶𝔬𝔲⠀⠀ 𝔞𝔯𝔢 ⠀⠀𝔦}}$
+$\color{#990026}{\text{           ⠀⠀ ⠀⠀    𝔦 ⠀⠀𝔞𝔪 ⠀⠀𝔶𝔬𝔲⠀⠀⠀⠀⠀ ⠀}}$<img src="https://files.catbox.moe/zcogjc.gif">$\color{#990026}{\text{⠀⠀  ⠀⠀⠀  𝔞𝔫𝔡 ⠀⠀𝔶𝔬𝔲⠀⠀ 𝔞𝔯𝔢 ⠀⠀𝔦}}$
 </p>
 <br>
 <p align="center">
