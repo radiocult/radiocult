@@ -44,8 +44,8 @@
   <summary>do not open (seriously)</summary>
   <br>
   still here? ok you're officially <a href="https://eeek.atabook.org/">signed up for the guestbook</a>.
-</details> </p>
-
+</details>
+</p>
 <p align="center">
   <img src="https://64.media.tumblr.com/21c0542ef52c9f43384a4bb9fe2a823a/a7c14f6316f1dc85-1c/s1280x1920/bed8cc448ccd28b560886c65411f489628967bcb.pnj">
 </p>
