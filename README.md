@@ -29,8 +29,6 @@
 <br>
 
 ‎
-
-<br>
 <br>
 <p align="center">
   <img src="blur.png">
