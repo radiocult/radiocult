@@ -31,7 +31,7 @@
 <br>
 <br>
 <p align="center">
-  <img decoding="async" src="https://i.pinimg.com/736x/be/43/cf/be43cfce98d9abf34d246177194c3ad2.jpg">
+  <img decoding="async" src="blur.gif">
 </p>
 
 <p align="center">
