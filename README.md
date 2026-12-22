@@ -36,7 +36,7 @@
 
 <p align="center">
   <br>
-$\color{#c0392b}{\text{           ⠀⠀ ⠀⠀    𝔦 ⠀⠀𝔞𝔪 ⠀⠀𝔶𝔬𝔲⠀⠀⠀⠀⠀ ⠀}}$<img src="https://files.catbox.moe/zcogjc.gif">⠀⠀  ⠀⠀⠀  𝔞𝔫𝔡 ⠀⠀𝔶𝔬𝔲⠀⠀ 𝔞𝔯𝔢 ⠀⠀𝔦
+$\color{#c0392b}{\text{           ⠀⠀ ⠀⠀    𝔦 ⠀⠀𝔞𝔪 ⠀⠀𝔶𝔬𝔲⠀⠀⠀⠀⠀ ⠀}}$<img src="https://files.catbox.moe/zcogjc.gif">$\color{#c0392b}{\text{⠀⠀  ⠀⠀⠀  𝔞𝔫𝔡 ⠀⠀𝔶𝔬𝔲⠀⠀ 𝔞𝔯𝔢 ⠀⠀𝔦}}$
 </p>
 <br>
 <p align="center">
@@ -45,7 +45,7 @@ $\color{#c0392b}{\text{           ⠀⠀ ⠀⠀    𝔦 ⠀⠀𝔞𝔪 ⠀⠀�
 <div align="center">
 <p align="center">
 <details>
-  <summary>$\color{#c0392b}{\textit{do not open (seriously)}}$</summary>
+  <summary>$\color{#899499}{\textit{do not open (seriously)}}$</summary>
   <br>
   $\color{#f4a7b9}{\text{still here? ok you're officially}}$ <a href="https://eeek.atabook.org/">signed up for the guestbook</a>.
 </details>
