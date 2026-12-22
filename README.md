@@ -17,9 +17,9 @@
 </a>
 
 
-<a href="https://eeek.atabook.org/">𝓐𝐭𝐚‎</a>
-               <a href="https://eeekky.straw.page/">𝓢𝐭𝐫𝐚𝐰</a>
-               <a href="https://en.pronouns.page/@eeekky">𝓟𝐫𝐨𝐧𝐨𝐮𝐧𝐬</a>
+<a href="https://eeek.atabook.org/">𝓐𝐭𝐚⠀⠀⠀⠀⠀‎</a>
+               <a href="https://eeekky.straw.page/">⠀⠀⠀⠀⠀𝓢𝐭𝐫𝐚𝐰⠀⠀⠀⠀⠀</a>
+               <a href="https://en.pronouns.page/@eeekky">⠀⠀⠀⠀⠀𝓟𝐫𝐨𝐧𝐨𝐮𝐧𝐬</a>
 </div>
 <div align="center">
 
