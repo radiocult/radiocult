@@ -21,9 +21,18 @@
 </a>
 
 
-<a href="https://eeek.atabook.org/">𝓐𝐭𝐚‎</a>
-               <a href="https://eeekky.straw.page/">𝓢𝐭𝐫𝐚𝐰</a>
-               <a href="https://en.pronouns.page/@eeekky">𝓟𝐫𝐨𝐧𝐨𝐮𝐧𝐬</a>
+<div align="center">
+  <br>
+  <a href="https://eeek.atabook.org/">
+    <img src="ata.gif" width="120" height="70" alt="Ata gif">
+  </a>&emsp;&emsp;<a href="https://eeekky.straw.page/">
+    <img src="pronouns.gif" width="120" height="70" alt="Straw gif">
+  </a>&emsp;&emsp;<a href="https://en.pronouns.page/@eeekky">
+    <img src="straw.gif" width="120" height="70" alt="Pronouns gif">
+  </a>
+  <br>
+  <a href="https://eeek.atabook.org/">𝓐𝐭𝐚‎</a>&emsp;&emsp;&emsp;&emsp;&emsp;<a href="https://eeekky.straw.page/">𝓢𝐭𝐫𝐚𝐰</a>&emsp;&emsp;&emsp;&emsp;&emsp;<a href="https://en.pronouns.page/@eeekky">𝓟𝐫𝐨𝐧𝐨𝐮𝐧𝐬</a>
+</div>
 </div>
 <div align="center">
 
