@@ -9,7 +9,7 @@
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://eeekky.straw.page/">
-  <img src="./assets/straw.gif" width="120" height="70" alt="Straw gif">
+  <img src="https://file.garden/ZaGf-neHfDeFelYd/wand/pngs/53tzep.png" width="120" height="70" alt="Straw gif">
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://en.pronouns.page/@eeekky">
