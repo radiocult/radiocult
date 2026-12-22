@@ -12,7 +12,7 @@
     <img src="ata.gif" width="120" height="70" alt="Ata gif">
   </a>&emsp;&emsp;&emsp;<a href="https://eeekky.straw.page/">
     <img src="pronouns.gif" width="120" height="70" alt="Straw gif">
-  </a>&emsp;&emsp;<a href="https://en.pronouns.page/@eeekky">
+  </a>&emsp;&emsp;&emsp;<a href="https://en.pronouns.page/@eeekky">
     <img src="straw.gif" width="120" height="70" alt="Pronouns gif">
   </a>
   <br>
