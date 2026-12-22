@@ -5,33 +5,25 @@
 <p align="center">
   <img src="https://64.media.tumblr.com/21c0542ef52c9f43384a4bb9fe2a823a/a7c14f6316f1dc85-1c/s1280x1920/bed8cc448ccd28b560886c65411f489628967bcb.pnj">
 </p>
+
 <div align="center">
-
 <br>
-
 <a href="https://eeek.atabook.org/">
-<img src="ata.gif" width="120" height="70" alt="Ata gif">
+  <img src="ata.gif" width="120" height="70" alt="Ata gif">
 </a>
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://eeekky.straw.page/">
-<img src="pronouns.gif" width="120" height="70" alt="Straw gif">
+  <img src="pronouns.gif" width="120" height="70" alt="Straw gif">
 </a>
-
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://en.pronouns.page/@eeekky">
-<img src="straw.gif" width="120" height="70" alt="Pronouns gif">
+  <img src="straw.gif" width="120" height="70" alt="Pronouns gif">
 </a>
-
-
-
 
 
 <a href="https://eeek.atabook.org/">𝓐𝐭𝐚‎</a>
-
                <a href="https://eeekky.straw.page/">𝓢𝐭𝐫𝐚𝐰</a>
-
                <a href="https://en.pronouns.page/@eeekky">𝓟𝐫𝐨𝐧𝐨𝐮𝐧𝐬</a>
-
 </div>
 <div align="center">
 
