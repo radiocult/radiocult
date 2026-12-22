@@ -31,7 +31,7 @@
 <br>
 <br>
 <p align="center">
-  <img decoding="async" src="blur.gif">
+  <img src="blur.gif">
 </p>
 
 <p align="center">
