@@ -20,8 +20,12 @@
 <a href="https://eeek.atabook.org/">𝓐𝔱𝔞‎</a>
                <a href="https://eeekky.straw.page/">𝓢𝔱𝔯𝔞𝔴</a>
                <a href="https://en.pronouns.page/@eeekky">𝓟𝔯𝔬𝔫𝓸𝓾𝓷𝓼</a>
-
-
+</div>
+<div align="center">
+  <div style=
+        "border: 2px dashed red; 
+        padding: 20px; text-align: center; 
+        max-width: 400px; margin: 0 auto;">
 <br>
  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎𐔌⠀name ᵒᵘ name
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ 00⠀⠀prn 𓏵 prn ◡◡
