@@ -17,9 +17,9 @@
 </a>
 
 
-<a href="https://eeek.atabook.org/">𝓐𝔱𝔞‎</a>
-               <a href="https://eeekky.straw.page/">𝓢𝔱𝔯𝔞𝔴</a>
-               <a href="https://en.pronouns.page/@eeekky">𝓟𝔯𝔬𝔫𝓸𝓾𝓷𝓼</a>
+<a href="https://eeek.atabook.org/">𝓐𝐭𝐚‎</a>
+               <a href="https://eeekky.straw.page/">𝓢𝐭𝐫𝐚𝐰</a>
+               <a href="https://en.pronouns.page/@eeekky">𝓟𝐫𝐨𝐧𝐨𝐮𝐧𝐬</a>
 </div>
 <div align="center">
 
@@ -29,10 +29,12 @@
 
 </div>
 <br>
+<br>
 <p align="center">
   <img decoding="async" src="https://i.pinimg.com/736x/be/43/cf/be43cfce98d9abf34d246177194c3ad2.jpg">
 </p>
 
 <p align="center">
+  <br>
   𝔦 ⠀⠀𝔞𝔪 ⠀⠀𝔶𝔬𝔲⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀𝔞𝔫𝔡 ⠀⠀𝔶𝔬𝔲⠀⠀ 𝔞𝔯𝔢 ⠀⠀𝔦
 </p>
