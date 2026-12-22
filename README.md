@@ -20,11 +20,11 @@
     <img src="straw.gif" width="120" height="70" alt="Pronouns gif">
   </a>
   <br><br>
-  <blockquote>
-    <a href="https://eeek.atabook.org/">𝓐𝐭𝐚‎</a> &nbsp;·&nbsp;
-    <a href="https://eeekky.straw.page/">𝓢𝐭𝐫𝐚𝐰</a> &nbsp;·&nbsp;
-    <a href="https://en.pronouns.page/@eeekky">𝓟𝐫𝐨𝐧𝐨𝐮𝐧𝐬</a>
-  </blockquote>
+
+  <a href="https://eeek.atabook.org/">𝓐𝐭𝐚‎</a> &nbsp;·&nbsp;
+  <a href="https://eeekky.straw.page/">𝓢𝐭𝐫𝐚𝐰</a> &nbsp;·&nbsp;
+  <a href="https://en.pronouns.page/@eeekky">𝓟𝐫𝐨𝐧𝐨𝐮𝐧𝐬</a>
+
 </div>
 <br>
 
