@@ -9,11 +9,11 @@
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://eeekky.straw.page/">
-  <img src="straw.gif" width="120" height="70" alt="Straw gif">
+  <img src="pronouns.gif" width="120" height="70" alt="Straw gif">
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://en.pronouns.page/@eeekky">
-  <img src="pronouns.gif" width="120" height="70" alt="Pronouns gif">
+  <img src="straw.gif" width="120" height="70" alt="Pronouns gif">
 </a>
 
 <br>
