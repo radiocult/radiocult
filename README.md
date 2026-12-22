@@ -19,7 +19,7 @@
   <a href="https://en.pronouns.page/@eeekky">
     <img src="straw.gif" width="120" height="70" alt="Pronouns gif">
   </a>
-  <br><br>
+  <br><br><br>
 
   <a href="https://eeek.atabook.org/">𝓐𝐭𝐚‎</a> &nbsp;·&nbsp;
   <a href="https://eeekky.straw.page/">𝓢𝐭𝐫𝐚𝐰</a> &nbsp;·&nbsp;
