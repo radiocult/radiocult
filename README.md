@@ -31,7 +31,7 @@
 <br>
 <br>
 <p align="center">
-  <img src="blur.gif">
+  <<img src="blur.png" width="120" height="70">
 </p>
 
 <p align="center">
