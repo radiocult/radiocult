@@ -47,7 +47,7 @@
 <details>
   <summary>$\color{#c0392b}{\textit{do not open (seriously)}}$</summary>
   <br>
-  $\color{#f4a7b9}{\text{still here? ok you're officially}}$ <a href="https://eeek.atabook.org/">$\color{#f4a7b9}{\textit{signed up for the guestbook}}$</a>.
+  $\color{#f4a7b9}{\text{still here? ok you're officially}}$ <a href="https://eeek.atabook.org/">signed up for the guestbook</a>.
 </details>
 </p>
 
