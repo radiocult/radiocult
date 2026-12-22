@@ -22,8 +22,7 @@
 <div align="center">
 
 <br>
-<br>
-‎<img src="https://files.catbox.moe/ap0lvv.gif">   ⠀𝐞𝐞𝐞𝐤  ⠀<img src="https://files.catbox.moe/rgbwa9.gif">
+
 ‎
 
 </div>
