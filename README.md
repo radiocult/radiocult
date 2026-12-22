@@ -24,13 +24,13 @@
 <div align="center">
 
 <br>
- ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎𐔌⠀name ᵒᵘ name
+‎𐔌⠀𝐞𝐞𝐞𝐤 
 ‎
 
 </div>
 <br>
 <p align="center">
-  <img decoding="async" src="https://i.pinimg.com/1200x/3b/a1/2f/3ba12fc4e9c85f03c8fc716bb207c307.jpg">
+  <img decoding="async" src="https://i.pinimg.com/736x/be/43/cf/be43cfce98d9abf34d246177194c3ad2.jpg">
 </p>
 
 <p align="center">
