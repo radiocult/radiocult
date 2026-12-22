@@ -21,7 +21,7 @@
                <a href="https://eeekky.straw.page/">𝓢𝔱𝔯𝔞𝔴</a>
                <a href="https://en.pronouns.page/@eeekky">𝓟𝔯𝔬𝔫𝓸𝓾𝓷𝓼</a>
 
-</div>
+
 <br>
  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎𐔌⠀name ᵒᵘ name
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ 00⠀⠀prn 𓏵 prn ◡◡
@@ -29,6 +29,7 @@
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎txt txt . .⠀txt txt ⏖
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ⏖⠀also text
 <br>
+</div>
 <p align="center">
   <img decoding="async" src="https://i.pinimg.com/originals/20/b7/01/20b701f1831a13807327d774342445e8.gif">
 </p>
