@@ -26,9 +26,9 @@
 <br>
  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎𐔌⠀name ᵒᵘ name
 ‎
-<br>
 
 </div>
+<br>
 <p align="center">
   <img decoding="async" src="https://i.pinimg.com/1200x/3b/a1/2f/3ba12fc4e9c85f03c8fc716bb207c307.jpg">
 </p>
