@@ -10,25 +10,16 @@
 <br>
 
 <a href="https://eeek.atabook.org/">
-
 <img src="ata.gif" width="120" height="70" alt="Ata gif">
-
 </a>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 <a href="https://eeekky.straw.page/">
-
 <img src="pronouns.gif" width="120" height="70" alt="Straw gif">
-
 </a>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 <a href="https://en.pronouns.page/@eeekky">
-
 <img src="straw.gif" width="120" height="70" alt="Pronouns gif">
-
 </a>
 
 
