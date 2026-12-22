@@ -28,7 +28,7 @@
 
 <br>
 <br>
-‎𐔌⠀𝐞𝐞𝐞𝐤  <img src="https://files.catbox.moe/zcogjc.gif">
+‎𐔌⠀𝐞𝐞𝐞𝐤  ⠀⠀⠀<img src="https://files.catbox.moe/zcogjc.gif">
 ‎
 
 </div>
